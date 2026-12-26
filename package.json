@@ -1,0 +1,38 @@
+{
+  "name": "adpilot-delivery-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AdPilot 投放台 — 基于 Vue 3 + TypeScript + Element Plus + Webpack 5 的国际化广告投放后台示例",
+  "author": "passlife02",
+  "license": "MIT",
+  "homepage": "https://github.com/passlife02/ad-delivery-admin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/passlife02/ad-delivery-admin.git"
+  },
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "build:report": "vue-cli-service build --report",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "1.1.4",
+    "core-js": "3.22.0",
+    "dayjs": "1.11.1",
+    "element-plus": "2.1.10",
+    "pinia": "2.0.13",
+    "vue": "3.2.33",
+    "vue-router": "4.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "17.0.29",
+    "@types/webpack-env": "1.16.4",
+    "@vue/cli-plugin-babel": "5.0.4",
+    "@vue/cli-plugin-typescript": "5.0.4",
+    "@vue/cli-service": "5.0.4",
+    "sass": "1.50.1",
+    "sass-loader": "12.6.0",
+    "typescript": "^5.4.5"
+  }
+}
